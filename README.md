@@ -1,0 +1,1 @@
+# AI Credit Scoring Fairness\n\nAI Credit Scoring Fairness - Evidence-based systemic critique.\n\nKeywords: ai, credit, scoring, fairness\n\nView full investigation: https://ai-labor-truth.manus.space
